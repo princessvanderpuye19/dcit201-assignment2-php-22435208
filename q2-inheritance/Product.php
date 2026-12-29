@@ -13,7 +13,7 @@ class Product
     protected float $price;
     private string $sku;
 
-    public function __construct()
+    public function __construct(string $name, float $price, string $sku)
     {
     }
    
