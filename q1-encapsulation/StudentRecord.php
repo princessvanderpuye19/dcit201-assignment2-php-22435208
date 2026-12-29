@@ -1,4 +1,11 @@
 <?php
+declare(strict_types=1);
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 1 (Encapsulation)
+ */
+
 class StudentRecord
 {
     private array $scores = [];

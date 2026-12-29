@@ -1,10 +1,17 @@
 <?php
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 1 (Encapsulation)
+ */
+
+declare(strict_types=1);
 
 require_once 'StudentRecord.php';
-$student = new StudentRecord("Prince Amponsah", 22456785);
+$student = new StudentRecord('22456785', 'Prince Amponsah');
 
-var_export('DCIT 201', 87);
-var_export('DCIT 204', 73);
+var_export('DCIT 201', true);
+var_export('DCIT 204', true);
 var_dump('MATH 334', 65);
 
 var_dump('DCIT 207', 110.0);
