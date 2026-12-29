@@ -1,4 +1,11 @@
 <?php
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 3 (Polymorphism)
+ */
+
+declare(strict_types=1);
 
 class BankTransfer implements PaymentMethod
 {

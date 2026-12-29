@@ -1,13 +1,20 @@
 <?php
-require_once 'Payment.php';
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 3 (Polymorphism)
+ */
 
-function checkout(Payment $method, float $amount): string
-{
-    $fee = $method->getFee($amount);
-    return sprintf('Payment of GHS %.2f processed (fee: GHS %.2f)', $amount, $fee);
-}
+declare(strict_types=1);
 
-/** @var Payment[] $methods */
+require_once 'Network.php';
+require_once 'PaymentMethod.php';
+require_once 'MobileMoney.php';
+require_once 'CardPayment.php';
+require_once 'CashPayment.php';
+require_once 'BankTransfer.php';
+require_once __DIR__ . '/checkout.php';
+
 $methods = [
     new MobileMoney(Network::MTN, '0241234567'),
     new CardPayment('4532015112830366'),
@@ -19,7 +26,6 @@ $amount = 200.00;
 $totalFees = 0.0;
 
 foreach ($methods as $method) {
-    echo checkout($method, $amount) . "\n";
     $totalFees += $method->getFee($amount);
 }
 
