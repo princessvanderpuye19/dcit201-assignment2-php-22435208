@@ -1,4 +1,11 @@
 <?php
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 4 (abstraction)
+ */
+
+declare(strict_types=1);
 
 interface Exportable
 {

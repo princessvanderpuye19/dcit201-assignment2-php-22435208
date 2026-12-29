@@ -1,5 +1,14 @@
 <?php
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 4 (abstraction)
+ */
+
+declare(strict_types=1);
+
 require_once 'ReportExporter.php';
+require_once 'Timestampable.php';
 
 $scores = [
     ['Student ID' => '22435290', 'Name' => 'Ama Mens', 'Score' => 88],

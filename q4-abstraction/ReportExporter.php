@@ -1,17 +1,20 @@
 <?php
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 4 (abstraction)
+ */
+
+declare(strict_types=1);
 
 abstract class ReportExporter implements Exportable
 {
     use Timestampable;
-}
-public  function stamp(string $date): string
+
+    public function stamp(string $date): string
     {
         return "Generated on {$date}";
     }
-
-abstract class ReportExporter implements Exportable
-{
-    use Timestampable;
 
     public function __construct(
         protected string $title,
