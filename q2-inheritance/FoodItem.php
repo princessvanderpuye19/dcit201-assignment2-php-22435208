@@ -1,4 +1,11 @@
 <?php
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 1 (Encapsulation)
+ */
+
+declare(strict_types=1);
 
 class foodItem extends product
 {

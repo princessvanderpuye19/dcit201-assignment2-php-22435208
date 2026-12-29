@@ -1,4 +1,11 @@
 <?php
+/*
+ * Name:VANDERPUYE PRINCESS
+ * Student ID:22435208
+ * Question: 2 (Inheritance)
+ */
+
+declare(strict_types=1);
 
 class Product
 {
@@ -6,27 +13,29 @@ class Product
     protected float $price;
     private string $sku;
 
-    public final function getSku()
+    public function __construct()
+    {
+    }
+   
+    final public  function getSku(): string
     {
         return $this->sku;
     }
 
-    public final function getPrice()
+    public function getPrice(): float
     {
         return $this->price;
     }
 
-    public final function getSummary()
+    public function getSummary(): string
     {
         return sprintf('%s, %s, %.2f', $this->name, $this->sku, $this->price);
     }
 
-    public function apllyDiscount(float $percent) {
-        if ($percent > 0) {
+    public function applyDiscount(float $percent) {
+        if ($percent > 0 && $percent <= 100 ) {
             $this->price -= ($this->price * $percent / 100);
         }
-        return 'product';
-        
-    
+         
     } 
 }
